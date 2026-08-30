@@ -1,3 +1,5 @@
+
+
 # Coqui TTS
 Text-to-speech extension for [Oobabooga's text-generation-webui](https://github.com/oobabooga/text-generation-webui) using [Coqui TTS](https://github.com/coqui-ai/TTS).
 
@@ -13,7 +15,7 @@ git clone https://github.com/Fire-Input/text-generation-webui-coqui-tts coqui_tt
 ```
 4. install the requirements
 ```
-pip install -r extensions/coqui_tts/requirements.txt
+pip install -r coqui_tts/requirements.txt
 ```
 
 ## Notes
